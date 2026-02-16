@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\bin\Debug\net10.0\Ejercicio_transporte.exe
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\bin\Debug\net10.0\Ejercicio_transporte.deps.json
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\bin\Debug\net10.0\Ejercicio_transporte.runtimeconfig.json
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\bin\Debug\net10.0\Ejercicio_transporte.dll
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\bin\Debug\net10.0\Ejercicio_transporte.pdb
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\Ejercicio_transporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\Ejercicio_transporte.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\Ejercicio_transporte.AssemblyInfo.cs
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\Ejercicio_transporte.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\Ejercicio_transporte.dll
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\refint\Ejercicio_transporte.dll
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\Ejercicio_transporte.pdb
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\Ejercicio_transporte.genruntimeconfig.cache
+C:\Users\user\source\repos\Ejercicio_transporte\Ejercicio_transporte\obj\Debug\net10.0\ref\Ejercicio_transporte.dll

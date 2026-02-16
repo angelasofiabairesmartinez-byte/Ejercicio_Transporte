@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|c:\\users\\user\\source\\repos\\ejercicio_transporte\\ejercicio_transporte\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|solutionrelative:ejercicio_transporte\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|c:\\users\\user\\source\\repos\\ejercicio_transporte\\ejercicio_transporte\\bicicletaelectrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|solutionrelative:ejercicio_transporte\\bicicletaelectrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|c:\\users\\user\\source\\repos\\ejercicio_transporte\\ejercicio_transporte\\taxi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|solutionrelative:ejercicio_transporte\\taxi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|c:\\users\\user\\source\\repos\\ejercicio_transporte\\ejercicio_transporte\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|solutionrelative:ejercicio_transporte\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|c:\\users\\user\\source\\repos\\ejercicio_transporte\\ejercicio_transporte\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BF2669-850B-4046-A6C6-2DA7A0246FFF}|Ejercicio_transporte\\Ejercicio_transporte.csproj|solutionrelative:ejercicio_transporte\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BicicletaElectrica.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\BicicletaElectrica.cs",
+              "RelativeDocumentMoniker": "Ejercicio_transporte\\BicicletaElectrica.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\BicicletaElectrica.cs",
+              "RelativeToolTip": "Ejercicio_transporte\\BicicletaElectrica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:11:06.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Taxi.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Taxi.cs",
+              "RelativeDocumentMoniker": "Ejercicio_transporte\\Taxi.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Taxi.cs",
+              "RelativeToolTip": "Ejercicio_transporte\\Taxi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:10:43.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Bus.cs",
+              "RelativeDocumentMoniker": "Ejercicio_transporte\\Bus.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Bus.cs",
+              "RelativeToolTip": "Ejercicio_transporte\\Bus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:10:16.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "Ejercicio_transporte\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Vehiculo.cs",
+              "RelativeToolTip": "Ejercicio_transporte\\Vehiculo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:09:44.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio_transporte\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ejercicio_transporte\\Ejercicio_transporte\\Program.cs",
+              "RelativeToolTip": "Ejercicio_transporte\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:08:23.056Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
